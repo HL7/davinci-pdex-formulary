@@ -11,24 +11,14 @@ WARNING: DA VINCI: The Change Log page (change_notes.html) does not include any 
 
 # 02 - Acknowledge using deprecated extension in an inherited snapshot (not added by this IG)
 
-%The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.0 is deprecated with the note: 'Use additionalBinding extension or element instead'%
+INFORMATION: StructureDefinition/insurance-plan-coverage: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 
 # 03 - Code drug is actually present in the code system, but not in the current fragment in THO
 
-WARNING: InsurancePlan/PayerInsurancePlanA1002: InsurancePlan.coverage[0].benefit[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-WARNING: InsurancePlan/PayerInsurancePlanA1002: InsurancePlan.plan[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-
-WARNING: InsurancePlan/PayerInsurancePlanA3001: InsurancePlan.coverage[0].benefit[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-WARNING: InsurancePlan/PayerInsurancePlanA3001: InsurancePlan.plan[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-
-WARNING: InsurancePlan/PayerInsurancePlanA3002: InsurancePlan.coverage[0].benefit[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-WARNING: InsurancePlan/PayerInsurancePlanA3002: InsurancePlan.plan[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-
-WARNING: InsurancePlan/PayerInsurancePlanA3004t: InsurancePlan.coverage[0].benefit[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-WARNING: InsurancePlan/PayerInsurancePlanA3004t: InsurancePlan.plan[0].type.coding[0].code: Unknown Code 'drug' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' version '4.0.1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 
 
 # 04 - Acknowledge we are using code systems that are draft in THO
+
 
 # 05 - Will leave the discriminator type as pattern for now, but consider moving to value when the bound version of US Core does the same
 
@@ -39,12 +29,14 @@ WARNING: InsurancePlan/PayerInsurancePlanA3004t: InsurancePlan.plan[0].type.codi
 
 # 07 - Tooling issue with GraphDefinition conversion
 
-WARNING: GraphDefinition.where(url = 'http://hl7.org/fhir/us/davinci-drug-formulary/GraphDefinition/FormularyGraphDefinition'): The resource needed to modified during loading to apply common headers copyright=null but this isn't possible for the type GraphDefinition because version conversion isn't working completely
 
-WARNING: GraphDefinition.where(url = 'http://hl7.org/fhir/us/davinci-drug-formulary/GraphDefinition/PayerInsurancePlanGraphDefinition'): The resource needed to modified during loading to apply common headers copyright=null but this isn't possible for the type GraphDefinition because version conversion isn't working completely
+WARNING: GraphDefinition.where(url = 'http://hl7.org/fhir/us/davinci-drug-formulary/GraphDefinition/FormularyGraphDefinition'): The resource needed to modified during loading to apply common headers  but this isn't possible for the type GraphDefinition because version conversion isn't working completely
+
+WARNING: GraphDefinition.where(url = 'http://hl7.org/fhir/us/davinci-drug-formulary/GraphDefinition/PayerInsurancePlanGraphDefinition'): The resource needed to modified during loading to apply common headers  but this isn't possible for the type GraphDefinition because version conversion isn't working completely
 
 # 08 - NEW Warning about FMM Level Being missed - This warning showed up after all publication approvals, but before the IG was able to be published.
-WARNING: ImplementationGuide/hl7.fhir.us.davinci-drug-formulary: ImplementationGuide: HL7 Implementation Guides should state their maturity explicitly using the extension http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm
+
+
 
 # 09 This system is actually required by core FHIR R4, so should be defined in THO for all IGs, not submitted just for this one. See https://hl7.org/fhir/R4/datatypes.html#MoneyQuantity
 
@@ -86,8 +78,6 @@ WARNING: ImplementationGuide/hl7.fhir.us.davinci-drug-formulary: ImplementationG
 # 11 Acknowledge this value set has too many codes for the publisher to expand
 
 # 12 These dependencies are inherited from Plan-Net so are already in the dependency list
-WARNING: DA VINCI: This IG does not include an explicit dependency on US Core 6.1.0.
-WARNING: DA VINCI: This IG does not include an explicit dependency on US Core 3.1.1.
 
 # 13 Acknowledge pinned versions
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-coverage to 7.0.0 from choices of 6.1.0 (hl7.fhir.us.core#6.1.0), 7.0.0 (hl7.fhir.us.core#7.0.0)%
@@ -101,11 +91,12 @@ WARNING: DA VINCI: This IG does not include an explicit dependency on US Core 3.
 %Pinned the version of http://hl7.org/fhir/StructureDefinition/location-boundary-geojson to 5.4.0 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0-cibuild (hl7.fhir.uv.extensions.r4#5.1.0-snapshot1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (hl7.fhir.uv.extensions.r4#5.4.0)
 %Pinned the version of http://terminology.hl7.org/ValueSet/insuranceplan-type to 1.0.1 from choices of 0.1.0 (hl7.terminology.r4#5.0.0), 1.0.0 (hl7.terminology.r4#5.5.0), 1.0.1 (hl7.terminology.r4#7.5.0)%
 %Pinned the version of http://terminology.hl7.org/CodeSystem/contactentity-type to 2.0.0 from choices of 0.5.0 (hl7.terminology.r4#5.0.0), 1.0.0 (hl7.terminology.r4#5.5.0), 2.0.0 (hl7.terminology.r4#7.5.0)%
+%Pinned the version of http://hl7.org/fhir/StructureDefinition/location-boundary-geojson to 5.4.1 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0-cibuild (hl7.fhir.uv.extensions.r4#5.1.0-snapshot1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (hl7.fhir.uv.extensions.r4#5.4.0), 5.4.1 (hl7.fhir.uv.extensions.r4#5.4.1)%
 
 # 14 Some pages mention conf verbs without actually being conf statements (such as in the change log)
 The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'FHIR-36137: Made the capability expectation for Insurance Plan Location profile SHALL in the CapabilityStatement.'
 
-# 15 Will not move code systems to THO for this STU update, since that would break backwards compatibility when the URLs change. Will move for next balloted release
+# 15 Will not move code systems to THO for the ballot, but will do so for publication
 
 INFORMATION: CodeSystem/usdf-BenefitCostTypeCS-TEMPORARY-TRIAL-USE: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
@@ -118,3 +109,10 @@ INFORMATION: CodeSystem/usdf-InsuranceItemTypeCS: CodeSystem: Most code systems 
 INFORMATION: CodeSystem/usdf-PharmacyBenefitTypeCS-TEMPORARY-TRIAL-USE: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
 INFORMATION: CodeSystem/usdf-PlanContactTypeCS-TEMPORARY-TRIAL-USE: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
+
+
+# 16 The following errors seem to be coming from the Da Vinci template, which is out of the author's control
+ERROR: ImplementationGuide/hl7.fhir.us.davinci-drug-formulary: ImplementationGuide.definition.extension[21].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/hl7.fhir.us.davinci-drug-formulary: ImplementationGuide.definition.extension[21].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+ERROR: ImplementationGuide/hl7.fhir.us.davinci-drug-formulary: ImplementationGuide.definition.extension[22].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/hl7.fhir.us.davinci-drug-formulary: ImplementationGuide.definition.extension[22].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
