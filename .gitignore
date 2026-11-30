@@ -1,5 +1,13 @@
 .DS_Store
 Thumbs.db
+_build.bat
+_build.sh
+_gencontinuous.bat
+_gencontinuous.sh
+_genonce.bat
+_genonce.sh
+_updatePublisher.bat
+_updatePublisher.sh
 /fsh-generated
 /input-cache
 /output
