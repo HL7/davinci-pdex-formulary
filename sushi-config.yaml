@@ -26,7 +26,7 @@ publisher:
 description: DaVinci Payer Data Exchange (PDex) US Drug Formulary"
 license: CC0-1.0
 dependencies:  
-  hl7.fhir.us.davinci-pdex-plan-net: current
+  hl7.fhir.us.davinci-pdex-plan-net: 2.0.0-ballot
   hl7.fhir.extensions.r5: 4.0.1 
   hl7.fhir.uv.extensions.r4: 5.4.0
   hl7.fhir.us.davinci-hrex:
